@@ -1,0 +1,38 @@
+{
+  "name": "crypto-key-management-toolkit",
+  "version": "1.0.0",
+  "description": "Secure cryptographic protocols in Node.js: AES-256-GCM, RSA-2048 digital signatures, HMAC-SHA256/512, bcrypt password hashing, and key rotation.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./aes-gcm": "./src/aesGcm.js",
+    "./rsa": "./src/rsaSignatures.js",
+    "./hmac": "./src/hmac.js",
+    "./password": "./src/passwordHash.js",
+    "./key-manager": "./src/keyManager.js",
+    "./server": "./src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "gui": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "cryptography",
+    "aes-256-gcm",
+    "rsa",
+    "hmac",
+    "bcrypt",
+    "key-management",
+    "security"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0"
+  }
+}
